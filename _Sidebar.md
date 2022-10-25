@@ -1,4 +1,4 @@
-#### ENTREGA 1 - ANÁLISIS DE CAPACIDAD (Semana 2)
+#### ENTREGA 1 - ANÁLISIS DE CAPACIDAD
 * [Postman Collections](Postman-collections)
 * [Documento arquitectura](Documento-arquitectura)
 * [Instrucciones de aplicación](Instrucciones-aplicación)
