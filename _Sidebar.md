@@ -7,6 +7,8 @@
 ----------
 #### Entrega 2
 * [Documento de arquitectura v2](Documento-arquitectura-v2)
+* [Instrucciones de aplicación v2](Instrucciones-aplicación-v2)
+* [Pruebas de estrés 2](Pruebas-de-estres-2)
 * [Video de entrega 2](Video-entrega-2)
 ----------
 #### Entrega 3
