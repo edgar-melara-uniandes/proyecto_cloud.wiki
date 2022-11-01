@@ -6,5 +6,13 @@
 * [Video de entrega](Video-entrega-1)
 ----------
 #### Entrega 2
+* [Instrucciones de aplicación v2](Instrucciones-aplicación-v2)
+* [Pruebas de estrés v2](Pruebas-de-estres-v2)
+* [Video de entrega 2](Video-entrega-2)
+----------
+#### Entrega 3
 * TBA
 ----------
+Otras actividades grupales
+* [Tecnologías + SLAs detrás de un servicio de nube](Tecnologias-y-SLAs-servicio-nube)
+* [Caso de una farmacia en Finlandia](Caso-farmacia-Finlandia)
