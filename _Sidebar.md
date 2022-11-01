@@ -6,7 +6,7 @@
 * [Video de entrega](Video-entrega-1)
 ----------
 #### Entrega 2
-* [Instrucciones de aplicación v2](Instrucciones-aplicación-v2)
+* [Documento de arquitectura v2](Documento-arquitectura-v2)
 * [Pruebas de estrés v2](Pruebas-de-estres-v2)
 * [Video de entrega 2](Video-entrega-2)
 ----------
