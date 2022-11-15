@@ -12,7 +12,7 @@
 * [Video de entrega 2](Video-entrega-2)
 ----------
 #### Entrega 3
-* [Documento de arquitectura v3](Documento-arquitectura-v2)
+* [Documento de arquitectura v3](Documento-arquitectura-v3)
 * [Instrucciones de aplicación v3](Instrucciones-aplicación-v3)
 * [Pruebas de estrés 3](Pruebas-de-estres-3)
 * [Video de entrega 3](Video-entrega-3)
