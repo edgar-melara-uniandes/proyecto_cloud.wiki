@@ -17,7 +17,7 @@
 * [Pruebas de estrés 3](Pruebas-de-estres-3)
 * [Video de entrega 3](Video-entrega-3)
 ----------
-#### Entrega 3
+#### Entrega 4
 * [Documento de arquitectura v4](Documento-arquitectura-v4)
 * [Instrucciones de aplicación v4](Instrucciones-aplicación-v4)
 * [Pruebas de estrés 4](Pruebas-de-estres-4)
