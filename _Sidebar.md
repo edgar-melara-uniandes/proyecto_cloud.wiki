@@ -23,6 +23,12 @@
 * [Pruebas de estrés 4](Pruebas-de-estres-4)
 * [Video de entrega 4](Video-entrega-4)
 ----------
+#### Entrega 5
+* [Documento de arquitectura v5](Documento-arquitectura-v5)
+* [Instrucciones de aplicación v5](Instrucciones-aplicación-v5)
+* [Pruebas de estrés 5](Pruebas-de-estres-5)
+* [Video de entrega 5](Video-entrega-5)
+----------
 Otras actividades grupales
 * [Tecnologías + SLAs detrás de un servicio de nube](Tecnologias-y-SLAs-servicio-nube)
 * [Caso de una farmacia en Finlandia](Caso-farmacia-Finlandia)
